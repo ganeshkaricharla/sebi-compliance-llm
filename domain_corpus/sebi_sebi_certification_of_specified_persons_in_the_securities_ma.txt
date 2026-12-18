@@ -1,0 +1,82 @@
+SECURITIES AND EXCHANGE BOARD OF INDIA (CERTIFICATION OF SPECIFIED PERSONS IN THE SECURITIES MARKETS) REGULATIONS, 2007 Amended upto October 09, 2026 F. No. 11/LC/GN/2007/4567. In exercise of the powers conferred by section 30 read with sections 11, 12 and 19 of the Securities and Exchange Board of India Act, 1992 (15 of 1992), the Board hereby makes the following regulations, namely:-
+CHAPTER I PRELIMINARY Short Title and Commencement.
+1. (1) These regulations may be called the Securities and Exchange Board of India (Certification of Specified Persons in the Securities Markets) Regulations, 2007.
+Definitions.
+2. (1) In these regulations, unless the context otherwise requires: -
+(b) “agent” means any person who is engaged in the activity of sale or distribution of securities on behalf of an issuer or a distributor for a commission or any other consideration;
+(c) (d) “Board” means the Securities and Exchange Board of India established under section 3 of the Act;
+(e) “certificate” means the certificate granted by NISM in accordance with these regulations;
+(f) “Continuing Professional Education” (CPE) means any course, programme, training programme, activity, conference, seminar that has been accredited or approved by NISM to enhance the knowledge, skills and professional competency of specified persons in the areas of securities, governance and ethics;
+(g) “distributor” means any person engaged by an intermediary or an issuer for the purpose of sale or distribution of securities;
+(h) “intermediary” means an entity registered under sections 11 or 12 of the Act and includes any person required to obtain any membership or approval from a stock exchange or a self-regulatory organization;
+(i) “issuer” means a company or a mutual fund or a collective investment scheme which has issued or proposes to issue securities to the public in accordance with the relevant regulations or guidelines made by the Board and also includes a venture capital fund registered under the relevant regulations or guidelines made by the Board;
+(j) “NISM” means the National Institute of Securities Markets established by the Board;
+(k) “principal” means persons who are actively engaged in the management of the intermediary’s securities business including supervision, solicitation, conduct of business, and includes:
+(1) Sole Proprietors
+(2) Managing Partners and
+(3) Whole Time Directors
+(l) “securities” means securities as defined in clause (h) of section 2 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956) ;
+(m) “specified person” means a principal or employee of an intermediary or an agent or distributor or other natural person engaged in the securities market business and includes an employee of a foreign portfolio investor or a foreign venture capital investor working in India.
+(2) Words and expressions used and not defined in these regulations shall have the meanings, if any, respectively assigned to them by or under the Act or the Securities Contracts (Regulation) Act, 1956 (42 of 1956) or the Companies Act, 2013 (18
+of 2013) or the Depositories Act, 1996 (22 of 1996) or rules and regulations made thereunder or any amendment thereto or re-enactment thereof.
+CHAPTER II CERTIFICATION OF SPECIFIED PERSONS Obligation to obtain certificate
+3. (1) The Board may specify such categories of specified persons to obtain the requisite certificate for engagement or employment with such classes of intermediaries, and within such time as may be specified by the Board:
+Provided that any notification previously issued by the Board under this sub- regulation prior to the coming into force of the Securities and Exchange Board of India (Certification of Associated Persons in the Securities Markets) (Amendment) Regulations, 2025 shall continue to remain in force till such time the notification is rescinded.
+(2) (3) A specified person who, as on the date specified by the Board, holds a certificate for a category as recognized by the Board shall not be required to obtain a fresh certificate for the same category during the validity of such certificate.
+(4) The Board for the purposes of sub regulation (1) may take into consideration:
+(a) whether the specified person as part of his work or operation deals or interacts with the investors, issuers or clients of intermediaries;
+(b) whether the specified person deals with assets or funds of investor or clients;
+(c) whether the specified person handles redressal of investor grievances;
+(d) whether the specified person is responsible for internal control or risk management;
+(e) whether the specified person is responsible for compliance of any rules or regulations;
+(f) whether the specified person is engaged in activities that have a bearing on operational risk of the intermediary.
+Manner of obtaining certificate
+4. (1) Subject to the provisions of this regulation, a specified person may obtain the certificate in any of the following manners, namely:-
+(a) by passing a certification examination conducted by any organization or self regulatory organization approved or engaged as may be specified by NISM from time to time; or
+(b) by obtaining such number of classroom credits accumulated through attending classes on such subjects as may be specified by NISM from time to time; or
+(c) by delivering such number of formal classroom sessions in all or specific programmes of continuing professional education as may be specified by NISM from time to time ; or
+(d) by passing a course or programme as may be specified by NISM in consultation with the Board from time to time.
+(2) a specified person being principal shall obtain the certificate in any of the
+manners specified in clause (a) or clause (b) or clause (c) or clause (d) of sub regulation (1).
+(3) a specified person, other than a principal, who has attained the age of fifty years or who has atleast ten years experience in the securities markets in the activities mentioned in sub regulation (4) of regulation 3 on the date of appearing for examination or date of obtaining CPE or date of enrolment in course or programme as may be specifiedby NISM in consultation with the Board, as the case may be, shall obtain the certificate in the relevant category in the manner specified in clause
+(a) or clause (b) or clause (d) of sub regulation (1).
+(4) a specified person other than those mentioned in sub regulation (2) or sub regulation (3) shall obtain the certificate in the manner specified in clause (a) or clause (d) of sub regulation (1).
+Validity period of certificate
+5. (1) The certificate granted under regulation 3 shall be valid for a period of three years or for such other extended period as may be specified by the Board from the date of the grant of the certificate or revalidation thereof as the case may be.
+(2) Unless otherwise provided by the Board, upon expiry of the validity of
+certificate possessed by a specified person, the certificate shall be revalidated for a period of three years or for such other extended period as may be specified by the Board at a time, provided the specified person successfully completes a programme of continuing professional education specified by NISM in accordance with Chapter IV of these regulations.
+Specified person not to undertake certain activities without a valid certificate
+6. No specified person engaged in any of the activities mentioned in clauses (a) to (f) of sub-regulation (4) of regulation 3 shall continue to be so engaged unless such a person holds a valid certificate as specified by the Board under sub regulation
+(1) of regulation 3.
+CHAPTER III POWERS AND FUNCTIONS OF NISM Powers and functions of NISM
+7. (1) NISM would perform the functions delegated to it under these regulations or as may be delegated by the Board.
+(2) Without prejudice to the generality of the foregoing provisions and the activities of NISM under its articles, the functions of NISM in respect of certification for specified persons in the securities market shall include putting in place and implementing the certification process, procedure and policies.
+(3) NISM in consultation with the Board may lay down standards which may –
+(a) specify that all or any portion of such standards shall be applicable to all or any category of specified persons working or associated with all or any class of
+intermediaries in securities market;
+(b) specify that no specified person in any such class may be qualified to be employed or engaged or continued to be employed or engaged by an intermediary unless he is in compliance with such standards of examination, continuing professional education requirements and such other qualifications as NISM in consultation with the Board may specify.
+Conduct of certification examination and programmes of continuing professional education
+8. For conducting certification examination and programme of continuing professional education, NISM may:
+(1) accredit, approve or engage any organization or self regulatory organization to administer certification examinations.
+(2) accredit, approve or engage any organization or self regulatory organization to conduct all or any programme of continuing professional education as may be specified from time to time.
+(3) require all specified persons appearing for certification examinations or undergoing programme of continuing professional education to pay reasonable fees or charges to defray the costs incurred in conducting such certification examinations and programmes of continuing professional education.
+CHAPTER IV CONTINUING PROFESSIONAL EDUCATION REQUIREMENTS Continuing Professional Education requirements for specified persons
+9. (1) NISM may specify the requirements for continuing professional education
+(CPE) for specified persons holding certificate and approve the programmes of CPE that may be conducted by entities accredited and engaged in accordance with regulation 8.
+(2) No intermediary shall permit any specified person to continue and no
+specified person shall continue to perform duties as a specified person unless such person has complied with the requirements specified by NISM under sub regulation (1) within 3 years from the date of obtaining the certificate or revalidation thereof.
+(3) The requirements of sub regulations (1) and (2) shall apply to specified persons who are engaged in any of the activities mentioned in clauses (a) to (f) of sub regulation (4) of regulation 3.
+Intermediary to ensure participation in continuing professional education
+10. (1) Each intermediary shall be responsible to ensure that its specified persons participate in a programme of continuing professional education approved by NISM under sub regulation (1) of regulation 9.
+(2) Specified persons shall take all appropriate and reasonable steps to participate in a programme of continuing professional education as required by the intermediary.
+CHAPTER V MISCELLANEOUS Certification of specified persons to be pre-condition for registration of intermediaries.
+11. Compliance with the provisions of these regulations shall be one of the factors to be taken into consideration by the Board for the purpose of determining eligibility criteria for grant or renewal of certificate of registration to an intermediary under the relevant regulations.
+Amendment to other regulations.
+12.The regulations specified in the Schedule to these regulations shall be amended in the manner and to the extent stated therein.
+Note:
+1. The Securities and Exchange Board of India (Certification of Associated Persons in the Securities Markets) Regulations, 2007 was published in the Gazette of India on October 17, 2007 vide F. No.11/LC/GN/2007/4567.
+2. The Securities and Exchange Board of India (Certification of Associated Persons in the Securities Markets) Regulations, 2007 was amended on –
+(a) January 7, 2014 by the Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2014 vide No. LAD-NRO/GN/2013-14/36/12.
+(b) July 15, 2025 by the Securities and Exchange Board of India (Certification of Associated Persons in the Securities Markets) (Amendment) Regulations, 2025 vide No. SEBI/LAD-NRO/GN/2025/251.
+(c) October 09, 2026 by the Securities and Exchange Board of India (Certification of Associated Persons in the Securities Markets) (Amendment) Regulations, 2026 vide No. SEBI/LAD-DOP/2026/319.
+This note does not form a part of the regulations.
